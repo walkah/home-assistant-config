@@ -11,5 +11,5 @@
       metadata: {}
       data: {}
       target:
-        area_id: lab
+        entity_id: cover.lab_blinds
   mode: single
