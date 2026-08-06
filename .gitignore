@@ -1,6 +1,7 @@
 .cache
 .cloud
 .config
+.ha_run.lock
 .storage
 tts
 deps
@@ -22,5 +23,6 @@ image
 
 /custom_components/battery_notes
 /custom_components/dyson_local
+/custom_components/nest_protect
 /custom_components/spook
 /custom_components/spook_inverse
