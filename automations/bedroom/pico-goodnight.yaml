@@ -1,0 +1,15 @@
+- alias: Bedroom Pico Goodnight
+  description: Press the bedroom Pico off button to run "Goodnight"
+  id: d69a6651-45d4-4e99-b685-f3745041f097
+  triggers:
+    - trigger: button.pressed
+      target:
+        entity_id: event.bedroom_bedroom_pico_off
+      options:
+        press_count: '1'
+  conditions: []
+  actions:
+    - action: script.goodnight
+      metadata: {}
+      data: {}
+  mode: single
